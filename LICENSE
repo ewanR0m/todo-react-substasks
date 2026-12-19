@@ -1,0 +1,9 @@
+Mozilla Public License Version 2.0
+==================================
+
+The original todo-react application is distributed under the Mozilla
+Public License, v. 2.0. If a copy of the MPL was not distributed with
+this file, You can obtain one at http://mozilla.org/MPL/2.0/.
+
+The subtask module (src/utils/subtasks.js, src/components/SubtaskList.jsx
+and related changes) is distributed under the same license.
